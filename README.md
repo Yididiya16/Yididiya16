@@ -84,7 +84,7 @@ A website for browsing food and placing orders.
 
 [View Source Code](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
 
-[Live Demo](YOUR_WEBSITE_URL)
+[Live Demo](http://localhost/distributed-vehicle-rental-and-sales-system-main/ )
 
 ### AI Demo
 
