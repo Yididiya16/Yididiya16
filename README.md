@@ -74,5 +74,33 @@
 
 </section>
 
+<section>
+<h2> These my project </h2>
+## My Projects
+
+### Food Ordering Website
+
+A website for browsing food and placing orders.
+
+[View Source Code](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
+
+[Live Demo](YOUR_WEBSITE_URL)
+
+### AI Demo
+
+An AI-powered application demonstrating my AI development skills.
+
+[View Source Code](YOUR_AI_REPOSITORY)
+
+[Live Demo](YOUR_AI_DEMO_URL)
+
+### My Portfolio
+
+My personal website showcasing my skills and projects.
+
+[Visit My Portfolio](YOUR_PORTFOLIO_URL)
+  
+</section>
+
 
 
